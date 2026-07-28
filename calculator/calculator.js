@@ -27,7 +27,7 @@ class EntryNode {
   }
 }
 
-class OperationNode {
+class OperationNode{
   constructor(entr, op) {
     this.entr = (entr != null) ? entr : null;
     this.op = (op != null) ? op : op;
